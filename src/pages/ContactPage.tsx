@@ -14,6 +14,7 @@ import { siteConfig } from '../data/siteData';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SeoHead } from '../components/SeoHead';
 import { GoogleMapEmbed } from '../components/GoogleMapEmbed';
+import { trackCtaClick } from '../lib/ctaTracking';
 
 export const ContactPage: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -51,6 +52,7 @@ export const ContactPage: React.FC = () => {
 
   const handleWhatsAppDirect = () => {
     const text = `Hello SAM Fabrication, I am reaching out from your Contact Page:%0A%0A*Name:* ${encodeURIComponent(formData.name || 'Not provided')}%0A*Phone:* ${encodeURIComponent(formData.phone || 'Not provided')}%0A*Project:* ${encodeURIComponent(formData.projectType)}%0A*Location:* ${encodeURIComponent(formData.location || 'Bangalore')}%0A*Message:* ${encodeURIComponent(formData.message || 'Please contact me for fabrication quotation')}`;
+    trackCtaClick('whatsapp', 'contact_form');
     window.open(`https://wa.me/${siteConfig.whatsappNumber}?text=${text}`, '_blank');
   };
 

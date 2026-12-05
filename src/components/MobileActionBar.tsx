@@ -24,7 +24,7 @@ export const MobileActionBar: React.FC<MobileActionBarProps> = ({ currentPath = 
   };
 
   return (
-    <div className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0B0F15]/95 backdrop-blur-md border-t border-[#1E2735] px-4 py-2.5 shadow-2xl">
+    <div data-cta-location="mobile_action_bar" className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0B0F15]/95 backdrop-blur-md border-t border-[#1E2735] px-4 py-2.5 shadow-2xl">
       <div className="grid grid-cols-2 gap-3 max-w-md mx-auto">
         
         {/* WhatsApp Button (Green) */}

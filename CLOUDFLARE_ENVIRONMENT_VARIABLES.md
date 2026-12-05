@@ -12,6 +12,7 @@
 | `PUBLIC_PHONE` | All | Direct customer phone line | Public | `+91 94533 44824` |
 | `PUBLIC_WHATSAPP` | All | WhatsApp inquiry destination number | Public | `919453344824` |
 | `PUBLIC_EMAIL` | All | Official business inquiry email | Public | `info@samfabrication.in` |
+| `VITE_GA_MEASUREMENT_ID` | Production (build variable) | GA4 Measurement ID that switches on call/WhatsApp click tracking (`click_to_call`, `click_to_whatsapp`). Redeploy after setting. | Public | `G-XXXXXXXXXX` (not set) |
 | `CF_TURNSTILE_SITE_KEY` | Production | Cloudflare Turnstile anti-bot public key | Public | Optional / Configurable |
 | `CF_TURNSTILE_SECRET_KEY` | Production | Cloudflare Turnstile server validation secret | Secret | Do NOT expose in frontend |
 | `LEAD_NOTIFICATION_EMAIL` | Production | Admin email address receiving quote forms | Secret | `quotes@samfabrication.in` |

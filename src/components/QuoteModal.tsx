@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Send, CheckCircle, ShieldCheck, Phone, MessageSquare } from 'lucide-react';
 import { siteConfig } from '../data/siteData';
+import { trackCtaClick } from '../lib/ctaTracking';
 
 interface QuoteModalProps {
   isOpen: boolean;
@@ -51,6 +52,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({ isOpen, onClose, default
 
   const handleWhatsAppDirect = () => {
     const text = `Hello SAM Fabrication, I would like to request a quote:%0A%0A*Name:* ${encodeURIComponent(formData.name || 'Not provided')}%0A*Phone:* ${encodeURIComponent(formData.phone || 'Not provided')}%0A*Project:* ${encodeURIComponent(formData.projectType)}%0A*Location:* ${encodeURIComponent(formData.location)}%0A*Material:* ${encodeURIComponent(formData.materialPreference)}%0A*Dimensions:* ${encodeURIComponent(formData.dimensions || 'To be measured on-site')}%0A*Requirements:* ${encodeURIComponent(formData.description || 'Please contact me for site measurement')}`;
+    trackCtaClick('whatsapp', 'quote_form');
     window.open(`https://wa.me/${siteConfig.whatsappNumber}?text=${text}`, '_blank');
   };
 
