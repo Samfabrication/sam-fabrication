@@ -234,7 +234,7 @@ export const servicesData: ServiceItem[] = [
     fullDescription: "From sculptural indoor floating metal stairs with integrated step lighting brackets to heavy-duty industrial external emergency fire escapes, SAM Fabrication engineers stairs that maximize square footage while adhering to rigorous structural load-bearing standards. If you are searching for dependable steel fabricators near me in Bangalore for duplex residences, commercial offices, or factory mezzanine access, our fabrication team delivers exceptional stability, clean weld seams, and ergonomic step geometry.",
     category: 'structural',
     image: '/images/project-ms-staircase.webp',
-    imageAlt: 'Custom MS internal staircase with floating metal steps in Yelahanka Bangalore',
+    imageAlt: 'Example floating mono-stringer metal staircase design with wooden treads and steel cable railing',
     features: [
       'Mono-stringer central spine and double-stringer steel stair designs',
       'Compact spiral staircases for tight terrace and mezzanine access',

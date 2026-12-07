@@ -155,6 +155,19 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                   </a>
                   , every installation is engineered at our Dasarahalli workshop for verified durability and structural safety.
                 </p>
+                {service.slug === 'staircase-fabrication' && (
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
+                    Planning a duplex or terrace staircase in a tight space? Compare spiral, floating and straight-flight layouts in our{' '}
+                    <a href="/blog/space-saving-staircase-design-ideas/" className="text-[#B77C26] hover:underline font-semibold">
+                      space-saving staircase design guide
+                    </a>
+                    , and see staircase railing prices on our{' '}
+                    <a href="/fabrication-rates-bangalore/" className="text-[#B77C26] hover:underline font-semibold">
+                      fabrication rates page
+                    </a>
+                    .
+                  </p>
+                )}
               </div>
 
               {/* Key Features */}
