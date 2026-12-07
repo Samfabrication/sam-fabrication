@@ -414,9 +414,9 @@ export const servicesData: ServiceItem[] = [
   {
     id: 'custom-welding-fabrication',
     slug: 'custom-welding-fabrication',
-    title: 'Best Welding Shop & Welding Services',
-    shortDescription: 'Top-rated welding shop & doorstep home welding service across Bangalore. Precision TIG/MIG, Aluminium welding, Gas brazing, and emergency MS/SS repairs open Mon–Sat.',
-    fullDescription: 'Looking for the best welding shop in Bangalore or professional welding services near you? Located on Dasarahalli Main Road (Bengaluru 560024) and open Monday through Saturday (9:00 AM – 8:00 PM), SAM Fabrication delivers industrial workshop welding and rapid doorstep welding services within a 16 km to 25 km radius across Bangalore. Whether you require aluminium TIG welding, gas brazing, fiber laser seams, or urgent structural repairs, our experienced welders provide durable, code-compliant joins.',
+    title: 'Welding Shop & Doorstep Welding Services',
+    shortDescription: 'Welding shop in Bangalore with doorstep and emergency same-day welding repairs. Aluminium TIG, MIG, gas brazing and fiber laser welding for MS, SS and aluminium. Call +91 94533 44824.',
+    fullDescription: 'Looking for a welding shop in Bangalore or doorstep welding services near you? Located on Dasarahalli Main Road (Bengaluru 560024) and open Monday through Saturday (9:00 AM – 8:00 PM), SAM Fabrication delivers industrial workshop welding and rapid doorstep welding services within a 16 km to 25 km radius across Bangalore. Whether you require aluminium TIG welding, gas brazing, fiber laser seams, or urgent structural repairs, our experienced welders provide durable, code-compliant joins.',
     category: 'custom',
     image: '/images/project-custom-fab.webp',
     imageAlt: 'Precision welding shop and custom metal fabrication in Bangalore for SS, MS, aluminium and laser-cut panels',
@@ -434,7 +434,7 @@ export const servicesData: ServiceItem[] = [
     ],
     faqs: [
       {
-        question: 'What makes SAM Fabrication one of the best welding shops in Bangalore?',
+        question: 'What welding work does SAM Fabrication handle in Bangalore?',
         answer: 'Our workshop features industrial TIG (AC/DC for aluminium), MIG/MAG, Oxy-Acetylene gas brazing, and portable inverter welding units. We offer walk-in workshop repairs on Dasarahalli Main Road and rapid mobile welding dispatch across Bengaluru.'
       },
       {

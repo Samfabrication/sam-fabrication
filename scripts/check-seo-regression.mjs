@@ -71,15 +71,15 @@ if (fs.existsSync(distHomePath)) {
 // 2. WELDING-PAGE METADATA LOCK
 // ==========================================
 const EXPECTED_WELD_URL = "/services/custom-welding-fabrication/";
-const EXPECTED_WELD_TITLE = "Best Welding Shop in Bangalore | Welding Services & Home Welding | SAM Fabrication";
-const EXPECTED_WELD_H1 = "Best Welding Shop & Welding Services in Bangalore";
+const EXPECTED_WELD_TITLE = "Welding Shop in Bangalore | Doorstep & Same-Day Welding | SAM Fabrication";
+const EXPECTED_WELD_H1 = "Welding Shop & Doorstep Welding Services in Bangalore";
 
 const weldRegistry = registry.pages.find((p) => p.url === EXPECTED_WELD_URL);
 assert(weldRegistry !== undefined, "Welding page entry exists in SEO_CONTENT_REGISTRY.json");
 if (weldRegistry) {
   assert(weldRegistry.title === EXPECTED_WELD_TITLE, `Welding registry title matches: "${EXPECTED_WELD_TITLE}"`);
   assert(weldRegistry.h1 === EXPECTED_WELD_H1, `Welding registry h1 matches: "${EXPECTED_WELD_H1}"`);
-  assert(weldRegistry.primaryKeyword === "best welding shop in bangalore", "Welding primary keyword locked");
+  assert(weldRegistry.primaryKeyword === "welding shop in bangalore", "Welding primary keyword locked");
 }
 
 const distWeldPath = path.join(root, "dist", EXPECTED_WELD_URL, "index.html");
