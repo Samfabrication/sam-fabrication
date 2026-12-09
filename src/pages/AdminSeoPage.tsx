@@ -17,7 +17,7 @@ export const AdminSeoPage: React.FC = () => {
   const keywordInventory = [
     { url: '/', keyword: 'fabrication works bangalore', intent: 'Commercial / Local', category: 'Core', title: 'SAM Fabrication | Metal Fabrication, Gates, Grills & Railings Bangalore', cannibalization: 'Unique' },
     { url: '/about-us/', keyword: 'metal fabrication company bangalore', intent: 'Commercial', category: 'Core', title: 'About Us | Certified Steel Fabricators Bangalore | SAM Fabrication', cannibalization: 'Unique' },
-    { url: '/services/', keyword: 'fabrication services bangalore', intent: 'Commercial Hub', category: 'Core', title: 'Fabrication Services in Bangalore | Custom Steel, MS & SS Solutions', cannibalization: 'Unique' },
+    { url: '/services/', keyword: 'metal fabricator in bangalore', intent: 'Commercial Hub', category: 'Core', title: 'Metal Fabricator in Bangalore | Fabrication Services | SAM Fabrication', cannibalization: 'Unique' },
     { url: '/services/gate-fabrication/', keyword: 'gate fabrication bangalore', intent: 'Transactional', category: 'Services', title: 'Gate Fabrication in Bangalore | Main Gates, Sliding & CNC Laser Cut Gates', cannibalization: 'Unique' },
     { url: '/services/ms-gates/', keyword: 'ms gates bangalore', intent: 'Transactional', category: 'Services', title: 'MS Gates in Bangalore | Heavy-Duty Mild Steel Main Gates', cannibalization: 'Unique' },
     { url: '/services/window-grills/', keyword: 'window grills bangalore', intent: 'Transactional', category: 'Services', title: 'Window Grills in Bangalore | Modern Safety & Designer Grills', cannibalization: 'Unique' },

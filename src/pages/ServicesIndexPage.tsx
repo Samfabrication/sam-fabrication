@@ -37,9 +37,9 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
   const servicesSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Metal Fabrication Services & Capabilities Bangalore | SAM Fabrication Engineering Work',
+    name: 'Metal Fabricator in Bangalore: Fabrication Services & Capabilities | SAM Fabrication Engineering Work',
     url: 'https://samfabrication.in/services/',
-    description: 'Explore custom metal fabrication services in Bangalore: workshop fabrication, architectural steel, safety grills, gates, sheds & structural welding.',
+    description: 'Metal fabricator in Bangalore, workshop on Dasarahalli Main Road. MS & SS gates, grills, railings, staircases, sheds & structural steel fabrication.',
     publisher: {
       '@id': 'https://samfabrication.in/#entity'
     }
@@ -48,8 +48,8 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
   return (
     <>
       <SeoHead
-        title="Metal Fabrication Services & Capabilities Bangalore | SAM Fabrication"
-        description="Explore custom metal fabrication services in Bangalore: workshop fabrication, architectural steel, safety grills, gates, sheds & structural welding."
+        title="Metal Fabricator in Bangalore | Fabrication Services | SAM Fabrication"
+        description="Metal fabricator in Bangalore, workshop on Dasarahalli Main Road. MS & SS gates, grills, railings, staircases, sheds & structural steel fabrication."
         canonical="https://samfabrication.in/services/"
         schema={servicesSchema}
       />
@@ -89,11 +89,15 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
               <span className="gold-gradient-text">Services &amp; Capabilities</span>
             </h1>
             <p className="text-xs sm:text-sm text-gray-300 leading-relaxed max-w-xl">
-              From our dedicated workshop in Dasarahalli, SAM Fabrication delivers certified{' '}
+              SAM Fabrication is a metal fabricator in Bangalore working from our workshop on Dasarahalli Main Road. As MS and SS fabricators, we handle{' '}
               <a href="/" className="text-[#D49B37] hover:underline font-semibold">
                 fabrication works in Bangalore
               </a>
-              . We engineer custom architectural metalwork, structural steel, and precision welding for residential, commercial, and industrial properties across the city.
+              {' '}from gates and window grills to railings, staircases, sheds, and structural steel, plus{' '}
+              <a href="/services/custom-welding-fabrication/" className="text-[#D49B37] hover:underline font-semibold">
+                doorstep welding
+              </a>
+              {' '}for homes and businesses across the city.
             </p>
           </div>
 
@@ -356,6 +360,25 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* 3c. CHOOSING A METAL FABRICATOR */}
+      <section className="bg-white py-12 px-4 sm:px-6 lg:px-8 border-t border-gray-200">
+        <div className="max-w-4xl mx-auto space-y-4">
+          <h2 className="text-xl sm:text-2xl font-bold font-serif-heading text-gray-950">
+            Choosing a Metal Fabricator in Bangalore
+          </h2>
+          <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+            Most metalwork jobs come down to three things: the right material, accurate site measurements, and clean welding and finishing. As steel fabricators for homes, shops, and commercial buildings, we work in mild steel (MS) and stainless steel (SS).
+          </p>
+          <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+            Before you contact any fabricator, it helps to have a few photos of the area, rough dimensions, and an idea of the finish you want. You can compare typical costs on our{' '}
+            <a href="/fabrication-rates-bangalore/" className="text-[#8E5B1C] hover:underline font-semibold">Bangalore fabrication rate card</a>
+            , see the{' '}
+            <a href="/areas-we-serve/" className="text-[#8E5B1C] hover:underline font-semibold">areas we serve</a>
+            , or call {siteConfig.phone} to talk through your requirement.
+          </p>
         </div>
       </section>
 
