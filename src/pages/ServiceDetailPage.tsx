@@ -428,6 +428,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                         <a href="/services/structural-steel-fabrication/" className="hover:text-[#B77C26]">• Heavy Steel</a>
                         <a href="/services/custom-welding-fabrication/" className="hover:text-[#B77C26]">• Doorstep Welding</a>
                         <a href="/services/event-fabrication/" className="hover:text-[#B77C26]">• Event Trusses</a>
+                        <a href="/services/sheet-metal-fabrication/" className="hover:text-[#B77C26]">• Sheet Metal</a>
                       </div>
                     </div>
                   </div>

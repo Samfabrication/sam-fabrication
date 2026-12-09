@@ -355,6 +355,12 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
                       <ArrowRight className="w-3 h-3 text-[#B77C26]" />
                     </a>
                   </li>
+                  <li>
+                    <a href="/services/sheet-metal-fabrication/" className="font-semibold text-gray-900 hover:text-[#B77C26] flex items-center justify-between">
+                      <span>• Sheet Metal Fabrication</span>
+                      <ArrowRight className="w-3 h-3 text-[#B77C26]" />
+                    </a>
+                  </li>
                 </ul>
               </div>
             </div>

@@ -507,6 +507,42 @@ export const servicesData: ServiceItem[] = [
       }
     
     ]
+  },
+  {
+    id: 'sheet-metal-fabrication',
+    slug: 'sheet-metal-fabrication',
+    title: 'Sheet Metal Fabrication',
+    shortDescription: 'Sheet metal fabrication in Bangalore: MS and SS sheet bending, folding, cutting and shearing for enclosures, panels, ducts, cable trays and covers. Call +91 94533 44824.',
+    fullDescription: 'SAM Fabrication takes sheet metal fabrication jobs from our workshop on Dasarahalli Main Road, Bangalore. We bend, fold, cut and shear mild steel (MS) and stainless steel (SS) sheet to make enclosures, panels and boxes, as well as ducts, cable trays and covers. Share a drawing, a rough sketch with measurements, or a sample piece, along with the quantity you need, and we will confirm what we can make and quote for it.',
+    category: 'custom',
+    image: '/images/service-sheet-metal.webp',
+    imageAlt: 'Illustrative image of sheet metal parts: a steel enclosure box, folded sheet panels, a perforated cable tray and a rectangular duct',
+    features: [
+      'Sheet bending and folding: channels, angles, brackets, flanged edges and box shapes',
+      'Sheet cutting and shearing to size from drawings or measurements',
+      'Enclosures and panels: electrical boxes, panel bodies, doors and covers',
+      'Ducts, cable trays and covers fabricated to the sizes you specify'
+    ],
+    materials: ['Mild Steel (MS) Sheet', 'Stainless Steel (SS) Sheet'],
+    specs: [
+      { label: 'Work Types', value: 'Bending, folding, cutting & shearing' },
+      { label: 'Typical Products', value: 'Enclosures, panels, ducts, cable trays & covers' },
+      { label: 'Quote Basis', value: 'Drawing or sample, material, sheet thickness, size, quantity & finish' }
+    ],
+    faqs: [
+      {
+        question: 'What sheet metal fabrication work does SAM Fabrication take in Bangalore?',
+        answer: 'We take sheet metal bending and folding, cutting and shearing, and fabrication of enclosures, panels, boxes, ducts, cable trays and covers in MS and SS sheet. Jobs are made at our workshop on Dasarahalli Main Road, Bangalore.'
+      },
+      {
+        question: 'Which materials do you use for sheet metal jobs?',
+        answer: 'We work with mild steel (MS) and stainless steel (SS) sheet. If your job needs a different material, call or WhatsApp +91 94533 44824 and we will tell you whether we can take it.'
+      },
+      {
+        question: 'How do I get a quote for sheet metal fabrication?',
+        answer: 'Send a drawing, a sketch with measurements, or a photo of a sample piece on WhatsApp to +91 94533 44824, along with the material, sheet thickness, quantity and finish you need. The price depends on those details, so we quote after reviewing the job.'
+      }
+    ]
   }
 ];
 
@@ -2321,6 +2357,18 @@ export const relatedServiceClusters: Record<string, RelatedServiceClusterItem[]>
       slug: 'staircase-fabrication',
       tag: 'Staircase Assembly & Repair',
       relationship: 'Doorstep welding service for fixing wobbly staircase handrails, replacing corroded steps, and stringer reinforcement.'
+    }
+  ],
+  'sheet-metal-fabrication': [
+    {
+      slug: 'custom-welding-fabrication',
+      tag: 'Welding & Assembly',
+      relationship: 'Bent and cut sheet parts often need welding to join seams, add brackets or fix enclosures to frames.'
+    },
+    {
+      slug: 'structural-steel-fabrication',
+      tag: 'Frames & Supports',
+      relationship: 'Cable trays, ducts and panels usually mount on steel frames and supports in factories and buildings.'
     }
   ],
   'event-fabrication': [

@@ -89,6 +89,11 @@ export const Footer: React.FC = () => {
                   Event Metal Fabrication
                 </a>
               </li>
+              <li>
+                <a href="/services/sheet-metal-fabrication/" className="text-gray-400 hover:text-white transition-colors">
+                  Sheet Metal Fabrication
+                </a>
+              </li>
               <li className="pt-1">
                 <a href="/fabrication-rates-bangalore/" className="text-[#D49B37] hover:text-[#E5B55D] font-medium transition-colors inline-flex items-center gap-1">
                   Fabrication Rates &amp; Price List &rarr;
