@@ -38,8 +38,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
   return (
     <>
       <SeoHead
-        title="About Us | SAM Fabrication Engineering Work Bangalore"
-        description="Learn about SAM Fabrication Engineering Work, Bangalore's premier steel & metal fabricator delivering custom structural, residential and commercial solutions."
+        title="About SAM Fabrication | Engineering Fabrication Works in Bangalore"
+        description="SAM Fabrication Engineering Work is an engineering fabrication works on Dasarahalli Main Road, Bangalore, making MS & SS gates, grills, railings, sheds and structural steel."
         canonical="https://samfabrication.in/about-us/"
         schema={aboutSchema}
       />
@@ -85,7 +85,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
             </h1>
 
             <p className="text-xs sm:text-sm text-gray-300 leading-relaxed max-w-xl">
-              SAM Fabrication is a trusted name in steel fabrication, gates, grills, railings and structural works, delivering custom solutions for residential, commercial and industrial projects across Bangalore.
+              SAM Fabrication Engineering Work is an engineering fabrication works on Dasarahalli Main Road, Bangalore. We handle steel fabrication, gates, grills, railings and structural works for residential, commercial and industrial projects across the city.
             </p>
 
             <div className="pt-2">

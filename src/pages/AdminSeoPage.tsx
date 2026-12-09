@@ -16,7 +16,7 @@ export const AdminSeoPage: React.FC = () => {
   // Keyword Master Data
   const keywordInventory = [
     { url: '/', keyword: 'fabrication works bangalore', intent: 'Commercial / Local', category: 'Core', title: 'SAM Fabrication | Metal Fabrication, Gates, Grills & Railings Bangalore', cannibalization: 'Unique' },
-    { url: '/about-us/', keyword: 'metal fabrication company bangalore', intent: 'Commercial', category: 'Core', title: 'About Us | Certified Steel Fabricators Bangalore | SAM Fabrication', cannibalization: 'Unique' },
+    { url: '/about-us/', keyword: 'engineering fabrication works bangalore', intent: 'Commercial', category: 'Core', title: 'About SAM Fabrication | Engineering Fabrication Works in Bangalore', cannibalization: 'Unique' },
     { url: '/services/', keyword: 'metal fabricator in bangalore', intent: 'Commercial Hub', category: 'Core', title: 'Metal Fabricator in Bangalore | Fabrication Services | SAM Fabrication', cannibalization: 'Unique' },
     { url: '/services/gate-fabrication/', keyword: 'gate fabrication bangalore', intent: 'Transactional', category: 'Services', title: 'Gate Fabrication in Bangalore | Main Gates, Sliding & CNC Laser Cut Gates', cannibalization: 'Unique' },
     { url: '/services/ms-gates/', keyword: 'ms gates bangalore', intent: 'Transactional', category: 'Services', title: 'MS Gates in Bangalore | Heavy-Duty Mild Steel Main Gates', cannibalization: 'Unique' },
@@ -37,7 +37,7 @@ export const AdminSeoPage: React.FC = () => {
     { url: '/our-work/', keyword: 'fabrication projects bangalore', intent: 'Portfolio Proof', category: 'Work', title: 'Our Work & Fabrication Projects | SAM Fabrication Bangalore', cannibalization: 'Unique' },
     { url: '/why-choose-us/', keyword: 'best fabricator in bangalore', intent: 'Commercial Trust', category: 'Core', title: 'Why Choose SAM Fabrication | Quality, Precision & Experience Bangalore', cannibalization: 'Unique' },
     { url: '/blog/', keyword: 'metal fabrication tips bangalore', intent: 'Informational Hub', category: 'Blog', title: 'Fabrication Blog, Ideas & Tips | SAM Fabrication Bangalore', cannibalization: 'Unique' },
-    { url: '/contact-us/', keyword: 'fabrication workshop contact bangalore', intent: 'Contact / Conversion', category: 'Core', title: 'Contact SAM Fabrication | Workshop Location & Quotations Bangalore', cannibalization: 'Unique' }
+    { url: '/contact-us/', keyword: 'fabrication work contact number', intent: 'Contact / Conversion', category: 'Core', title: 'Contact SAM Fabrication | Fabrication Work Contact Number Bangalore', cannibalization: 'Unique' }
   ];
 
   const filteredKeywords = keywordInventory.filter((k) =>

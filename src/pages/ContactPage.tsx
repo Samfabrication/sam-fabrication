@@ -83,8 +83,8 @@ export const ContactPage: React.FC = () => {
   return (
     <>
       <SeoHead
-        title="Contact Us | Get a Free Quote | SAM Fabrication Engineering Work"
-        description="Contact SAM Fabrication Engineering Work in Bangalore. Call +91 94533 44824 or request a free consultation and quotation for your fabrication project."
+        title="Contact SAM Fabrication | Fabrication Work Contact Number Bangalore"
+        description="Fabrication work contact number for SAM Fabrication Engineering Work, Bangalore: call or WhatsApp +91 94533 44824. Workshop on Dasarahalli Main Road."
         canonical="https://samfabrication.in/contact-us/"
         schema={contactSchema}
       />
@@ -106,7 +106,9 @@ export const ContactPage: React.FC = () => {
             Let's Build Your Project Together
           </h1>
           <p className="text-xs sm:text-sm text-gray-300 max-w-xl mx-auto">
-            Contact SAM Fabrication Engineering Work for quotes, site measurements, and custom fabrication inquiries across Bangalore.
+            Contact SAM Fabrication Engineering Work for quotes, site measurements, and custom fabrication inquiries across Bangalore. Our fabrication work contact number is{' '}
+            <a href={`tel:${siteConfig.phoneClean}`} className="text-[#D49B37] font-semibold hover:underline">{siteConfig.phone}</a>
+            {' '}(call or WhatsApp).
           </p>
         </div>
       </section>

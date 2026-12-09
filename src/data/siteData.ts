@@ -212,6 +212,10 @@ export const servicesData: ServiceItem[] = [
     ],
     faqs: [
       {
+        question: 'What fabrication work do you do for balconies?',
+        answer: 'For balconies we fabricate MS railings, SS railings, balcony safety grills and metal canopies. Send photos and rough measurements of your balcony to +91 94533 44824 (call or WhatsApp) and we can suggest suitable designs and materials.'
+      },
+      {
         question: 'Are MS railings safe for external balconies in Bangalore?',
         answer: 'Yes, when properly primed with zinc phosphate and oven-baked powder coating, MS railings endure outdoor rain and sun exposure for many years.'
       },
