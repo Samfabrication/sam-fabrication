@@ -30,7 +30,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'gate-fabrication',
     title: 'Gate Fabrication',
     shortDescription: "Custom gate fabrication in Bangalore: automated sliding gates, folding gates, CNC laser-cut main gates & heavy MS/SS entrance security systems.",
-    fullDescription: "Looking for the best fabrication works in Bangalore for custom entrance gates? At SAM Fabrication Engineering Work, we design, fabricate, and install modern sliding gates, telescopic gates, folding gates, and designer CNC laser-cut main gates across Bangalore. Whether you need a motorized sliding gate for an industrial compound or an architectural steel gate with brass accents for your villa, our steel fabricators ensure precision alignment, heavy bearing tracks, and durable anti-rust coatings with free doorstep site measurement across Bangalore.",
+    fullDescription: "Looking for the best fabrication works in Bangalore for custom entrance gates? At SAM Fabrication Engineering Work, we design, fabricate, and install modern sliding gates, telescopic gates, folding gates, collapsible gates, compound gates, and designer CNC laser-cut main gates across Bangalore. If you are looking for an iron gate, we build it in mild steel (MS), the standard gate steel today, and add wrought-iron style details where your design needs them. Whether you need a motorized sliding gate for an industrial compound or an architectural steel gate with brass accents for your villa, our steel fabricators ensure precision alignment, heavy bearing tracks, and durable anti-rust coatings with free doorstep site measurement across Bangalore.",
     category: 'gates',
     image: '/images/project-main-gate.webp',
     imageAlt: 'Custom gate fabrication in Bangalore with CNC laser-cut geometric gold inlay pattern',
@@ -39,7 +39,9 @@ export const servicesData: ServiceItem[] = [
       'Dual-layer anti-rust primer with electrostatic powder coating',
       'Custom CNC sheet metal laser cutting with geometric & floral motifs',
       'Seamless automation readiness for hydraulic and mechanical gate motors',
-      'Built-in pedestrian wicket gate options for compact driveway entries'
+      'Built-in pedestrian wicket gate options for compact driveway entries',
+      'Collapsible (folding channel) gates for shop fronts, house entrances, balconies and staircase openings',
+      'Compound and boundary gates made to your measured compound wall opening'
     ],
     materials: ['Mild Steel (IS 2062 Grade)', 'Grade 304 Stainless Steel', 'Wrought Iron Elements', 'Brass/Gold Inlays'],
     specs: [
@@ -68,8 +70,19 @@ export const servicesData: ServiceItem[] = [
       {
         question: "What is the contact number and workshop address for gate fabrication near me in Bangalore?",
         answer: "You can contact SAM Fabrication directly at our Bangalore fabrication works contact number +91 94533 44824 (call or WhatsApp). Our workshop is located on Dasarahalli Main Road near Sobha Moonstone, Bengaluru 560024. We dispatch technicians for free site surveys across Hebbal, Yelahanka, Manyata, Indiranagar, Whitefield, and surrounding Bangalore localities."
+      },
+      {
+        question: "Do you make collapsible gates in Bangalore?",
+        answer: "Yes. We fabricate and install collapsible gates (folding channel gates) for shop fronts, house entrances, balconies and staircase openings. Each gate is made to your measured opening and fitted with top and bottom guide tracks and a lockable closing channel. Call or WhatsApp +91 94533 44824 to book a site measurement."
+      },
+      {
+        question: "Can you build a compound gate to match my compound wall?",
+        answer: "Yes. We build compound and boundary gates as swing gates, sliding gates or with a separate pedestrian wicket gate, sized to your compound wall opening and driveway width. We take site measurements first so the gate posts, hinges or sliding track suit your wall and ground level."
+      },
+      {
+        question: "Do you make iron gates?",
+        answer: "Yes. Most gates people call iron gates are made in mild steel (MS) today, because it is strong, easy to weld and repair, and takes primer and powder coating well. We fabricate MS gates and can add wrought-iron style scrolls and ornamental details for a traditional look."
       }
-    
     ]
   },
   {
