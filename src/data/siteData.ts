@@ -924,6 +924,8 @@ If you plan to install motorized remote control or smart RFID access in the futu
     slug: 'top-10-modern-grill-designs-for-windows',
     title: 'Top 10 Modern Grill Designs for Windows',
     excerpt: 'Explore the latest window grill designs that combine safety, durability and modern aesthetics.',
+    seoTitle: 'Modern Window Grill Designs for Homes | Box, Jali & Bar Grills',
+    seoDescription: 'Modern window grill ideas for Bangalore homes: minimalist bar, geometric box, laser-cut jali and planter box grills, plus options that suit apartment rules.',
     content: `Window grills have evolved from heavy, ornate iron cages into sleek, contemporary architectural features that complement modern Bangalore home facades.
 
 ### 1. Minimalist Horizontal Bar Grills

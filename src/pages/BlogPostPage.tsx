@@ -56,8 +56,8 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onOpenQuote })
   return (
     <>
       <SeoHead
-        title={`${post.title} | SAM Fabrication Guide`}
-        description={post.excerpt}
+        title={post.seoTitle ?? `${post.title} | SAM Fabrication Guide`}
+        description={post.seoDescription ?? post.excerpt}
         canonical={`https://samfabrication.in/blog/${post.slug}/`}
         ogType="article"
         ogImage={`https://samfabrication.in${post.image}`}

@@ -44,6 +44,9 @@ export interface BlogPostItem {
   image: string;
   imageAlt: string;
   isFeatured?: boolean;
+  /** Optional search-result title/description; must match SEO_CONTENT_REGISTRY.json when set. */
+  seoTitle?: string;
+  seoDescription?: string;
   author: {
     name: string;
     role: string;
