@@ -58,13 +58,21 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
         ? 'Heavy Structural Steel Fabrication Company in Bangalore | PEB & I-Beam Works | SAM Fabrication'
         : service.slug === 'event-fabrication'
           ? 'Event Fabrication Vendors in Bangalore | Stage Truss, Booths & Arches | SAM Fabrication'
-          : `${service.title} in Bangalore | SAM Fabrication Engineering Work`;
+          : service.slug === 'staircase-fabrication'
+            ? 'Metal Staircase Fabrication in Bangalore | Spiral & MS Stairs'
+            : `${service.title} in Bangalore | SAM Fabrication Engineering Work`;
+
+  // Keep the client-side meta description in sync with the prerendered registry value.
+  const seoDescription =
+    service.slug === 'staircase-fabrication'
+      ? 'Spiral, floating and straight MS staircases for homes, terraces and factories, made at our Dasarahalli workshop. Call or WhatsApp +91 94533 44824.'
+      : service.shortDescription;
 
   return (
     <>
       <SeoHead
         title={seoTitle}
-        description={service.shortDescription}
+        description={seoDescription}
         canonical={`https://samfabrication.in/services/${service.slug}/`}
       />
 
