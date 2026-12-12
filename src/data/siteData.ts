@@ -90,7 +90,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'window-grills',
     title: 'Window Grills',
     shortDescription: "MS safety window grills, balcony box grills & French window security grills in Bangalore. Anti-rust primer, apartment-compliant designs & quick installation.",
-    fullDescription: "Protect your home without sacrificing ventilation or natural light. Recognized for dependable metal fabrication works in Bangalore, SAM Fabrication designs and manufactures modern window security grills, balcony box grills with planter shelves, and custom French window safety frames. Our window grill fabricators engineer each unit to meet Bangalore apartment society bylaws while ensuring child safety, intrusion deterrence, and long-lasting rust protection.",
+    fullDescription: "Protect your home without sacrificing ventilation or natural light. Recognized for dependable metal fabrication works in Bangalore, SAM Fabrication designs and manufactures modern window security grills, balcony box grills with planter shelves, and custom French window safety frames. Our window grill fabricators engineer each unit to meet Bangalore apartment society bylaws while ensuring child safety, intrusion deterrence, and long-lasting rust protection. Our grill work also covers full balcony grills that enclose open balconies, utility areas and sit-outs, each made to your measured opening.",
     category: 'grills',
     image: '/images/project-window-grill.webp',
     imageAlt: 'Modern safety window grill with minimalist horizontal steel bars in Hebbal residential project',
@@ -99,7 +99,8 @@ export const servicesData: ServiceItem[] = [
       'High-tensile solid bright square rods and hollow steel tubes',
       'Concealed anchor bolt fasteners tamper-proof from exterior',
       'Matte black, charcoal grey, and metallic powder-coated finishes',
-      'Box grill extensions for plant pots and AC outdoor unit security'
+      'Box grill extensions for plant pots and AC outdoor unit security',
+      'Full balcony grills to enclose open balconies, utility areas and sit-outs'
     ],
     materials: ['Mild Steel (MS)', 'Stainless Steel (SS 304)', 'Cast Iron Ornamental Brackets'],
     specs: [
@@ -123,8 +124,15 @@ export const servicesData: ServiceItem[] = [
       {
         question: "How do I book a site measurement, and what is your Bangalore contact number for window grills?",
         answer: "To book a free site visit anywhere in Bangalore, call or WhatsApp our contact number +91 94533 44824. Our technicians visit villas, independent houses, and apartments with design catalogues, measure window openings precisely, and provide an instant transparent quote."
+      },
+      {
+        question: "Do you make balcony grills in Bangalore?",
+        answer: "Yes. We fabricate MS balcony grills that fully enclose open balconies, utility areas and sit-outs, as well as balcony box grills with planter shelves. Each balcony grill is made to your measured opening with child-safe bar spacing (maximum 4-inch gap), and we follow your apartment association's rules on design and finish."
+      },
+      {
+        question: "What grill work do you do?",
+        answer: "Our grill work covers window grills, balcony grills, box grills with planter shelves and French window safety grills for apartments, villas and independent houses. Grills are made in mild steel (MS), with stainless steel (SS 304) on request, and finished with primer and enamel or powder coating. Call or WhatsApp +91 94533 44824 to book a site measurement."
       }
-    
     ]
   },
   {
