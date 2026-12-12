@@ -216,7 +216,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'ms-railings',
     title: 'MS Railings',
     shortDescription: "Modern mild steel (MS) railings in Bangalore: geometric balusters, laser-cut panels & matte powder coating for balconies, terraces and stairways.",
-    fullDescription: "Achieve the trending contemporary industrial aesthetic with custom mild steel (MS) railing systems from SAM Fabrication. As one of the dedicated metal fabrication works in Bangalore for modern villas, duplex apartments, and commercial spaces, we fabricate clean horizontal geometric slats, slender vertical balusters, CNC laser-cut sheets, and durable thermoset powder-coated railings that deliver robust structural protection with refined architectural lines.",
+    fullDescription: "Achieve the trending contemporary industrial aesthetic with custom mild steel (MS) railing systems from SAM Fabrication. As one of the dedicated metal fabrication works in Bangalore for modern villas, duplex apartments, and commercial spaces, we fabricate clean horizontal geometric slats, slender vertical balusters, CNC laser-cut sheets, and durable thermoset powder-coated railings that deliver robust structural protection with refined architectural lines. We make MS staircase railings for internal and external stairs, and terrace railings for open terraces and rooftops, each measured on site and made to fit.",
     category: 'railings',
     image: '/images/project-balcony-railing.webp',
     imageAlt: 'Architectural mild steel balcony railing with black powder coated finish in HSR Layout',
@@ -224,7 +224,9 @@ export const servicesData: ServiceItem[] = [
       'Matte charcoal, graphite black, and textured bronze powder coats',
       'Sturdy floor-mount core drill installation with anchor grout',
       'Seamless corner returns and ergonomic flat-top handrails',
-      'Cost-effective modern architectural styling'
+      'Cost-effective modern architectural styling',
+      'Staircase railings with handrails that follow the stair line on internal and external stairs',
+      'Terrace railings for open terraces and rooftops in duplexes and independent houses'
     ],
     materials: ['Mild Steel Flat Bars', 'Square Hollow Sections', 'Electrostatic Powder Coat'],
     specs: [
@@ -247,8 +249,15 @@ export const servicesData: ServiceItem[] = [
       {
         question: "Can you fabricate custom designer metal railings to match architectural drawings?",
         answer: "Yes. Our Bangalore steel fabricators collaborate regularly with architects, interior designers, and homeowners to execute custom designs from CAD drawings or reference images. Reach our engineering team at +91 94533 44824 for design consultation and site measurements."
+      },
+      {
+        question: "Do you make MS staircase railings?",
+        answer: "Yes. We fabricate MS staircase railings for internal and external stairs in homes, duplexes and commercial buildings. The railing and handrail are made to follow your stair line, and we measure the staircase on site before fabrication. Call or WhatsApp +91 94533 44824 to book a site measurement."
+      },
+      {
+        question: "Do you fabricate terrace railings in Bangalore?",
+        answer: "Yes. We fabricate MS terrace railings for open terraces and rooftops in duplexes, villas and independent houses. Each terrace railing is made to your measured terrace edge and finished with primer and enamel or powder coating for outdoor rain and sun."
       }
-    
     ]
   },
   {
