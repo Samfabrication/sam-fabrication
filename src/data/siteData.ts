@@ -1156,6 +1156,8 @@ Traditional carports require four support pillars, which frequently obstruct car
     slug: 'latest-main-gate-designs-for-modern-homes',
     title: 'Latest Main Gate Designs for Modern Homes',
     excerpt: 'Explore trending main gate designs that enhance the beauty, safety and value of your property.',
+    seoTitle: 'Modern Main Gate Fabrication Designs | Laser-Cut & Louvered',
+    seoDescription: 'Main gate design ideas for Bangalore homes: charcoal gates with laser-cut gold inlays, louvered privacy gates, and wicket gates built into sliding gates.',
     content: `Modern architecture emphasizes sleek lines, minimalist proportions, and contrasting material palettes. Discover the top main gate design trends sweeping Bangalore residential layouts in 2026.
 
 ### 1. Matte Charcoal with Metallic Gold Inlays
