@@ -41,7 +41,8 @@ export const servicesData: ServiceItem[] = [
       'Seamless automation readiness for hydraulic and mechanical gate motors',
       'Built-in pedestrian wicket gate options for compact driveway entries',
       'Collapsible (folding channel) gates for shop fronts, house entrances, balconies and staircase openings',
-      'Compound and boundary gates made to your measured compound wall opening'
+      'Compound and boundary gates made to your measured compound wall opening',
+      'Gate repair and welding for existing gates, at our workshop or on site'
     ],
     materials: ['Mild Steel (IS 2062 Grade)', 'Grade 304 Stainless Steel', 'Wrought Iron Elements', 'Brass/Gold Inlays'],
     specs: [
@@ -82,6 +83,10 @@ export const servicesData: ServiceItem[] = [
       {
         question: "Do you make iron gates?",
         answer: "Yes. Most gates people call iron gates are made in mild steel (MS) today, because it is strong, easy to weld and repair, and takes primer and powder coating well. We fabricate MS gates and can add wrought-iron style scrolls and ornamental details for a traditional look."
+      },
+      {
+        question: "Do you repair and weld existing gates?",
+        answer: "Yes. We take gate repair and welding work for existing MS gates, such as broken welds, worn hinges and gates that have sagged or gone out of line. Small repairs can be done on site with portable welding equipment, and bigger jobs at our Dasarahalli workshop. Send photos of the gate to +91 94533 44824 on WhatsApp so we can tell you what it needs."
       }
     ]
   },
@@ -90,7 +95,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'window-grills',
     title: 'Window Grills',
     shortDescription: "MS safety window grills, balcony box grills & French window security grills in Bangalore. Anti-rust primer, apartment-compliant designs & quick installation.",
-    fullDescription: "Protect your home without sacrificing ventilation or natural light. Recognized for dependable metal fabrication works in Bangalore, SAM Fabrication designs and manufactures modern window security grills, balcony box grills with planter shelves, and custom French window safety frames. Our window grill fabricators engineer each unit to meet Bangalore apartment society bylaws while ensuring child safety, intrusion deterrence, and long-lasting rust protection. Our grill work also covers full balcony grills that enclose open balconies, utility areas and sit-outs, each made to your measured opening.",
+    fullDescription: "Protect your home without sacrificing ventilation or natural light. Recognized for dependable metal fabrication works in Bangalore, SAM Fabrication designs and manufactures modern window security grills, balcony box grills with planter shelves, and custom French window safety frames. Our window grill fabricators engineer each unit to meet Bangalore apartment society bylaws while ensuring child safety, intrusion deterrence, and long-lasting rust protection. Our grill work also covers full balcony grills that enclose open balconies, utility areas and sit-outs, each made to your measured opening, and safety door grills for main doors.",
     category: 'grills',
     image: '/images/project-window-grill.webp',
     imageAlt: 'Modern safety window grill with minimalist horizontal steel bars in Hebbal residential project',
@@ -100,7 +105,8 @@ export const servicesData: ServiceItem[] = [
       'Concealed anchor bolt fasteners tamper-proof from exterior',
       'Matte black, charcoal grey, and metallic powder-coated finishes',
       'Box grill extensions for plant pots and AC outdoor unit security',
-      'Full balcony grills to enclose open balconies, utility areas and sit-outs'
+      'Full balcony grills to enclose open balconies, utility areas and sit-outs',
+      'Safety door grills for main doors of apartments and houses'
     ],
     materials: ['Mild Steel (MS)', 'Stainless Steel (SS 304)', 'Cast Iron Ornamental Brackets'],
     specs: [
@@ -132,6 +138,10 @@ export const servicesData: ServiceItem[] = [
       {
         question: "What grill work do you do?",
         answer: "Our grill work covers window grills, balcony grills, box grills with planter shelves and French window safety grills for apartments, villas and independent houses. Grills are made in mild steel (MS), with stainless steel (SS 304) on request, and finished with primer and enamel or powder coating. Call or WhatsApp +91 94533 44824 to book a site measurement."
+      },
+      {
+        question: "Do you make safety door grills?",
+        answer: "Yes. We fabricate MS safety door grills for the main doors of apartments, villas and independent houses. Each safety door grill is made to your measured door frame and finished with primer and enamel or powder coating. Call or WhatsApp +91 94533 44824 to book a site measurement."
       }
     ]
   },
@@ -140,7 +150,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'ms-gates',
     title: 'MS Gates',
     shortDescription: "Heavy-duty mild steel (MS) gates in Bangalore: sliding, swing & double-leaf gates. High-tensile Tata/Jindal steel, anti-rust primers & custom fabrication.",
-    fullDescription: "Mild Steel (MS) is the premier choice for homeowners, developers, and commercial establishments seeking high-impact resistance, versatile design customization, and cost-effective steel fabrication works in Bangalore. If you are searching for experienced MS gate fabricators near me or reliable metal fabrication works in Bangalore, SAM Fabrication delivers heavy-duty sliding, swing, cantilever, and double-leaf gates engineered from branded Tata and Jindal steel sections with industrial-grade anti-corrosive primers.",
+    fullDescription: "Mild Steel (MS) is the premier choice for homeowners, developers, and commercial establishments seeking high-impact resistance, versatile design customization, and cost-effective steel fabrication works in Bangalore. If you are searching for experienced MS gate fabricators near me or reliable metal fabrication works in Bangalore, SAM Fabrication delivers heavy-duty sliding, swing, cantilever, and double-leaf gates engineered from branded Tata and Jindal steel sections with industrial-grade anti-corrosive primers. We also fabricate MS fencing for compound walls, plots and property boundaries, made to match your gate where you need it.",
     category: 'gates',
     image: '/images/project-sliding-gate.webp',
     imageAlt: 'Heavy-duty horizontal slat sliding gate installed at private residence in Devanahalli',
@@ -148,7 +158,8 @@ export const servicesData: ServiceItem[] = [
       'High strength-to-weight structural steel hollow sections',
       'Custom laser-cut decorative infill sheet options',
       'Economical pricing without sacrificing structural rigidity',
-      'Smooth bearing hinges engineered for heavy gate swing loads'
+      'Smooth bearing hinges engineered for heavy gate swing loads',
+      'MS fencing for compound walls, plots and property boundaries'
     ],
     materials: ['High Tensile Carbon Mild Steel', 'Zinc Rich Primer', 'Polyurethane Topcoat'],
     specs: [
@@ -171,8 +182,11 @@ export const servicesData: ServiceItem[] = [
       {
         question: "What is your workshop address and contact number for MS gate fabrication in Bangalore?",
         answer: "Reach SAM Fabrication directly via call or WhatsApp at +91 94533 44824. Our central fabrication workshop is located on Dasarahalli Main Road near Sobha Moonstone, Bengaluru 560024, open Monday to Saturday from 9:00 AM to 8:00 PM."
+      },
+      {
+        question: "Do you do fencing work in Bangalore?",
+        answer: "Yes. We fabricate and install MS fencing for compound walls, open plots and property boundaries, and can match the fencing design to your gate. We measure the boundary on site first, then fabricate the fence panels and fix them to your wall or posts."
       }
-    
     ]
   },
   {
@@ -180,7 +194,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'ss-railings',
     title: 'SS Railings',
     shortDescription: "AISI 304 Grade stainless steel railings in Bangalore for balconies, stairs & terraces. Glass-steel railings, TIG welding & mirror or brushed satin finish.",
-    fullDescription: "Add modern luxury and lifetime rust immunity to your property with Bangalore's trusted stainless steel fabricators. At SAM Fabrication Engineering Work, we rank among the top steel fabrication works in Bangalore for architectural Grade 304 Stainless Steel railings. We provide precision Argon TIG welded joints, seamless handrail bends, invisible fastenings, and modern combinations with 10mm/12mm toughened safety glass for balconies, internal staircases, and rooftop terrace parapets.",
+    fullDescription: "Add modern luxury and lifetime rust immunity to your property with Bangalore's trusted stainless steel fabricators. At SAM Fabrication Engineering Work, we rank among the top steel fabrication works in Bangalore for architectural Grade 304 Stainless Steel railings. We provide precision Argon TIG welded joints, seamless handrail bends, invisible fastenings, and modern combinations with 10mm/12mm toughened safety glass for balconies, internal staircases, and rooftop terrace parapets. Beyond railings, we also take general stainless steel (SS) fabrication work made to your drawing, sample or site measurement.",
     category: 'railings',
     image: '/images/project-ss-railing.webp',
     imageAlt: 'Grade 304 stainless steel balcony railing installed at Manyata Tech Park residential complex',
@@ -188,7 +202,8 @@ export const servicesData: ServiceItem[] = [
       'Guaranteed AISI 304 / 316 Grade Stainless Steel (100% rustproof)',
       'Satin hairline brushed finish or radiant mirror chrome polish',
       'Seamless TIG welding with argon gas shielding for clean joints',
-      'Toughened architectural glass panels with stainless steel spigots'
+      'Toughened architectural glass panels with stainless steel spigots',
+      'General SS fabrication work made to your drawing, sample or measurements'
     ],
     materials: ['AISI Grade 304 Stainless Steel', 'AISI Grade 316 (Coastal / Poolside)', 'Toughened Safety Glass'],
     specs: [
@@ -207,8 +222,11 @@ export const servicesData: ServiceItem[] = [
       {
         question: "How do I contact your stainless steel fabrication team for a quote in Bangalore?",
         answer: "You can contact our Bangalore steel fabrication desk directly at +91 94533 44824 (call or WhatsApp). We provide free on-site staircase and balcony measurements across Bangalore and share detailed, itemized estimates within 24 hours."
+      },
+      {
+        question: "Do you take general SS fabrication work apart from railings?",
+        answer: "Yes. Apart from SS railings, we take general stainless steel fabrication jobs for homes, shops and businesses, made to your drawing, a sample piece or our site measurement. Send a photo or sketch of what you need to +91 94533 44824 on WhatsApp and we will tell you if we can make it."
       }
-    
     ]
   },
   {
