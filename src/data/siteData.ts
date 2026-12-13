@@ -337,7 +337,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'metal-sheds',
     title: 'Metal Sheds',
     shortDescription: "Rooftop metal sheds, terrace steel framing, warehouse storage sheds & industrial utility enclosures across Bangalore. 100% waterproof installation.",
-    fullDescription: "Transform rooftop terraces, industrial compounds, and commercial premises into shaded, functional spaces. As one of the established steel fabrication works in Bangalore, SAM Fabrication designs and constructs heavy-duty rooftop metal sheds, warehouse storage sheds, factory lean-to extensions, and weatherproof utility enclosures. Our steel sheds reduce top-floor building heat by shielding concrete slabs from direct solar radiation while ensuring 100% leak-proof reliability during Bangalore monsoons.",
+    fullDescription: "Transform rooftop terraces, industrial compounds, and commercial premises into shaded, functional spaces. As one of the established steel fabrication works in Bangalore, SAM Fabrication designs and constructs heavy-duty rooftop metal sheds, warehouse storage sheds, factory lean-to extensions, and weatherproof utility enclosures. Our steel sheds reduce top-floor building heat by shielding concrete slabs from direct solar radiation while ensuring 100% leak-proof reliability during Bangalore monsoons. For homes, we build terrace roofing sheds over open terraces and rooftops, fabricate the MS roof trusses that carry the roofing sheets, and make metal pergolas for terraces and outdoor sit-outs.",
     category: 'sheds',
     image: '/images/commitment-carport.webp',
     imageAlt: 'Heavy-duty structural metal car parking shed with dark steel frame',
@@ -345,7 +345,10 @@ export const servicesData: ServiceItem[] = [
       'Thermal insulation options to keep interior spaces cool',
       'Clear-span trusses without obstructing internal support pillars',
       'Corrugated color-coated zinc-aluminium alloy roofing sheets',
-      'High wind load anchoring with chemical fasteners into RCC slabs'
+      'High wind load anchoring with chemical fasteners into RCC slabs',
+      'Terrace roofing sheds over open terraces and rooftops of homes and apartments',
+      'MS roof trusses fabricated in our workshop to suit your roof span',
+      'Metal pergolas for terraces, gardens and outdoor sit-outs'
     ],
     materials: ['Tata Bluescope / Jindal Steel Sheets', 'Heavy C-Channels', 'RHS Hollow Sections'],
     specs: [
@@ -364,8 +367,19 @@ export const servicesData: ServiceItem[] = [
       {
         question: "Who can I contact in Bangalore for rooftop shed estimation and site survey?",
         answer: "You can reach SAM Fabrication directly at +91 94533 44824 or visit our workshop on Dasarahalli Main Road (Bengaluru 560024). We provide complimentary site surveys and structural load checks across North, East, South, and West Bangalore."
+      },
+      {
+        question: "Do you build terrace roofing sheds in Bangalore?",
+        answer: "Yes. We build terrace roofing sheds over open terraces and rooftops of independent houses, duplexes and apartment buildings, using an MS frame and colour-coated roofing sheets. We measure the terrace on site first so the shed size, roof slope and anchoring suit your slab."
+      },
+      {
+        question: "Do you fabricate roof trusses for sheds?",
+        answer: "Yes. We fabricate MS roof trusses at our Dasarahalli workshop and install them on site to carry the roofing sheets for terrace sheds, storage sheds and factory sheds. The truss design depends on the span and roof size, which we confirm after site measurement."
+      },
+      {
+        question: "Do you make metal pergolas?",
+        answer: "Yes. We make metal pergolas for terraces, gardens and outdoor sit-outs, with an open-rafter or covered top as you prefer, finished with primer and enamel or powder coating. Call or WhatsApp +91 94533 44824 to book a site measurement."
       }
-    
     ]
   },
   {
