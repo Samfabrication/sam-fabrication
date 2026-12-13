@@ -605,6 +605,88 @@ export const servicesData: ServiceItem[] = [
         answer: 'Send a drawing, a sketch with measurements, or a photo of a sample piece on WhatsApp to +91 94533 44824, along with the material, sheet thickness, quantity and finish you need. The price depends on those details, so we quote after reviewing the job.'
       }
     ]
+  },
+  {
+    id: 'rolling-shutters',
+    slug: 'rolling-shutters',
+    title: 'Rolling Shutters',
+    shortDescription: 'Rolling shutters in Bangalore: manual MS, gear-operated, motorised, perforated and polycarbonate shutters, plus repair and servicing of existing shutters. Call +91 94533 44824.',
+    fullDescription: 'SAM Fabrication makes, installs and repairs rolling shutters across Bangalore from our workshop on Dasarahalli Main Road. We supply manual MS rolling shutters, gear-operated shutters for wider or heavier openings, and motorised shutters that open with a switch or remote. For shop fronts that need to stay visible after hours, we also make perforated and polycarbonate rolling shutters. Every new shutter is made to your measured opening, and we repair and service existing shutters that have become stiff, noisy, jammed or damaged.',
+    category: 'gates',
+    image: '/images/service-rolling-shutters.webp',
+    imageAlt: 'Illustrative image of a closed grey mild steel rolling shutter on a shop front',
+    features: [
+      'Manual MS rolling shutters for shops, garages and storerooms',
+      'Gear-operated rolling shutters for wider and heavier openings',
+      'Motorised rolling shutters that open with a switch or remote',
+      'Perforated and polycarbonate rolling shutters for see-through shop fronts',
+      'Rolling shutter repair and servicing for stiff, noisy, jammed or damaged shutters'
+    ],
+    materials: ['Mild Steel (MS) Shutter Slats', 'Perforated Steel Slats', 'Polycarbonate Panels'],
+    specs: [
+      { label: 'Shutter Types', value: 'Manual, gear-operated, motorised, perforated & polycarbonate' },
+      { label: 'Repairs', value: 'Repair and servicing of existing rolling shutters' },
+      { label: 'Quote Basis', value: 'Opening width and height, shutter type, operation & finish' }
+    ],
+    faqs: [
+      {
+        question: 'Which types of rolling shutters do you make in Bangalore?',
+        answer: 'We make manual MS rolling shutters, gear-operated rolling shutters, motorised rolling shutters, and perforated and polycarbonate rolling shutters. We help you choose based on the opening size, how often the shutter is used and whether the shop front needs to stay visible.'
+      },
+      {
+        question: 'Should I choose a manual, gear-operated or motorised rolling shutter?',
+        answer: 'Manual shutters suit smaller openings that are lifted by hand. Gear-operated shutters use a handle and gearbox, which makes wider or heavier shutters easier to lift. Motorised shutters open with a switch or remote and suit large or frequently used openings. We suggest the right type after measuring your opening.'
+      },
+      {
+        question: 'Do you repair old rolling shutters?',
+        answer: 'Yes. We repair and service existing rolling shutters that have become stiff, noisy, jammed or damaged. Send a photo or short video of the shutter on WhatsApp to +91 94533 44824 so we can tell you what it needs.'
+      },
+      {
+        question: 'How do I get a quote for a rolling shutter?',
+        answer: 'Call or WhatsApp +91 94533 44824 with the width and height of the opening and the type of shutter you want, or book a site measurement. The price depends on the size, shutter type, operation and finish, so we quote after checking those details.'
+      }
+    ]
+  },
+  {
+    id: 'safety-doors',
+    slug: 'safety-doors',
+    title: 'Safety Doors',
+    shortDescription: 'Safety door fabrication in Bangalore: MS and SS safety doors, CNC laser-cut design safety doors and safety door grills for apartments, villas and houses. Call +91 94533 44824.',
+    fullDescription: 'SAM Fabrication makes safety doors for the main entrances of apartments, villas and independent houses across Bangalore. We fabricate full MS (mild steel) safety doors, stainless steel (SS) safety doors, and safety door grills that fit in front of your existing main door. For a decorative look, we cut patterns on our own CNC laser cutting machine to make laser-cut design safety doors. Each door is made at our Dasarahalli Main Road workshop to your measured door frame and finished to suit your entrance.',
+    category: 'grills',
+    image: '/images/service-safety-doors.webp',
+    imageAlt: 'Illustrative image of a black MS safety door with a laser-cut geometric pattern at an apartment entrance',
+    features: [
+      'Full MS safety doors for apartment and house main entrances',
+      'SS safety doors for a rust-resistant finish',
+      'CNC laser-cut design safety doors cut on our own laser machine',
+      'Safety door grills that fit in front of your existing main door',
+      'Every door made to your measured door frame'
+    ],
+    materials: ['Mild Steel (MS)', 'Stainless Steel (SS)', 'Laser-Cut Steel Sheet'],
+    specs: [
+      { label: 'Door Types', value: 'MS safety doors, SS safety doors, laser-cut design doors & safety door grills' },
+      { label: 'Made At', value: 'Our workshop on Dasarahalli Main Road, Bangalore' },
+      { label: 'Quote Basis', value: 'Door frame size, material, design & finish' }
+    ],
+    faqs: [
+      {
+        question: 'What types of safety doors do you make?',
+        answer: 'We make full MS safety doors, SS safety doors, CNC laser-cut design safety doors and safety door grills for the main doors of apartments, villas and independent houses in Bangalore.'
+      },
+      {
+        question: 'What is the difference between a safety door and a safety door grill?',
+        answer: 'A safety door is a full steel door, often with a solid or laser-cut panel. A safety door grill is a lighter, open grill that fits in front of your existing main door and lets air and light through. We make both and can help you choose.'
+      },
+      {
+        question: 'Can you make a safety door to my own design?',
+        answer: 'Yes. We cut decorative patterns on our own CNC laser cutting machine, so you can choose a design or share a reference image. We confirm the design and door size with you before fabrication.'
+      },
+      {
+        question: 'How do I get a quote for a safety door?',
+        answer: 'Call or WhatsApp +91 94533 44824 with your door frame size, the material you prefer (MS or SS) and a reference image if you have one, or book a site measurement. The price depends on the size, material, design and finish.'
+      }
+    ]
   }
 ];
 
@@ -2421,6 +2503,30 @@ export const relatedServiceClusters: Record<string, RelatedServiceClusterItem[]>
       slug: 'staircase-fabrication',
       tag: 'Staircase Assembly & Repair',
       relationship: 'Doorstep welding service for fixing wobbly staircase handrails, replacing corroded steps, and stringer reinforcement.'
+    }
+  ],
+  'rolling-shutters': [
+    {
+      slug: 'gate-fabrication',
+      tag: 'Gates & Entrances',
+      relationship: 'Many shop and godown entrances combine a rolling shutter with a collapsible gate or compound gate.'
+    },
+    {
+      slug: 'custom-welding-fabrication',
+      tag: 'Welding Repairs',
+      relationship: 'Bent guide channels, broken brackets and damaged slats on old shutters often need welding repair.'
+    }
+  ],
+  'safety-doors': [
+    {
+      slug: 'window-grills',
+      tag: 'Window & Balcony Grills',
+      relationship: 'Homes that add a safety door often add matching window grills and balcony grills at the same time.'
+    },
+    {
+      slug: 'gate-fabrication',
+      tag: 'Main Gates',
+      relationship: 'Independent houses often match the safety door design with the main gate, including laser-cut patterns.'
     }
   ],
   'sheet-metal-fabrication': [

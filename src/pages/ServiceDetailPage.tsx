@@ -411,6 +411,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                       <div className="flex flex-col space-y-0.5 text-gray-600">
                         <a href="/services/gate-fabrication/" className="hover:text-[#B77C26]">• Main Gates</a>
                         <a href="/services/window-grills/" className="hover:text-[#B77C26]">• Safety Grills</a>
+                        <a href="/services/safety-doors/" className="hover:text-[#B77C26]">• Safety Doors</a>
+                        <a href="/services/rolling-shutters/" className="hover:text-[#B77C26]">• Rolling Shutters</a>
                         <a href="/services/ms-gates/" className="hover:text-[#B77C26]">• MS Gates</a>
                       </div>
                     </div>

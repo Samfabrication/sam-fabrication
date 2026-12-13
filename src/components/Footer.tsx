@@ -31,6 +31,16 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
+                <a href="/services/safety-doors/" className="text-gray-400 hover:text-white transition-colors">
+                  Safety Doors
+                </a>
+              </li>
+              <li>
+                <a href="/services/rolling-shutters/" className="text-gray-400 hover:text-white transition-colors">
+                  Rolling Shutters
+                </a>
+              </li>
+              <li>
                 <a href="/services/ss-railings/" className="text-gray-400 hover:text-white transition-colors">
                   SS 304 Balcony Railings
                 </a>

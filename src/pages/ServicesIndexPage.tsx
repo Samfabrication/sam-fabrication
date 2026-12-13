@@ -257,6 +257,18 @@ export const ServicesIndexPage: React.FC<ServicesIndexPageProps> = ({ onOpenQuot
                     </a>
                   </li>
                   <li>
+                    <a href="/services/safety-doors/" className="font-semibold text-gray-900 hover:text-[#B77C26] flex items-center justify-between">
+                      <span>• Safety Doors</span>
+                      <ArrowRight className="w-3 h-3 text-[#B77C26]" />
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/services/rolling-shutters/" className="font-semibold text-gray-900 hover:text-[#B77C26] flex items-center justify-between">
+                      <span>• Rolling Shutters</span>
+                      <ArrowRight className="w-3 h-3 text-[#B77C26]" />
+                    </a>
+                  </li>
+                  <li>
                     <a href="/services/ms-gates/" className="font-semibold text-gray-900 hover:text-[#B77C26] flex items-center justify-between">
                       <span>• Mild Steel (MS) Gates</span>
                       <ArrowRight className="w-3 h-3 text-[#B77C26]" />
