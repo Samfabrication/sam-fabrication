@@ -60,13 +60,17 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
           ? 'Event Fabrication Vendors in Bangalore | Stage Truss, Booths & Arches | SAM Fabrication'
           : service.slug === 'staircase-fabrication'
             ? 'Metal Staircase Fabrication in Bangalore | Spiral & MS Stairs'
-            : `${service.title} in Bangalore | SAM Fabrication Engineering Work`;
+            : service.slug === 'window-grills'
+              ? 'Window Grill Work in Bangalore | Balcony & Safety Door Grills'
+              : `${service.title} in Bangalore | SAM Fabrication Engineering Work`;
 
   // Keep the client-side meta description in sync with the prerendered registry value.
   const seoDescription =
     service.slug === 'staircase-fabrication'
       ? 'Spiral, floating and straight MS staircases for homes, terraces and factories, made at our Dasarahalli workshop. Call or WhatsApp +91 94533 44824.'
-      : service.shortDescription;
+      : service.slug === 'window-grills'
+        ? 'MS window grills, balcony grills, planter box grills and safety door grills for Bangalore homes, made to measure. Call or WhatsApp +91 94533 44824.'
+        : service.shortDescription;
 
   return (
     <>
