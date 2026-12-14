@@ -198,6 +198,19 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                     , made to match your railing pattern.
                   </p>
                 )}
+                {service.slug === 'ms-railings' && (
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
+                    Not sure whether MS or SS suits your balcony or staircase? Read our{' '}
+                    <a href="/blog/stainless-steel-vs-ms-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                      MS vs SS railing comparison
+                    </a>
+                    {' '}or see our{' '}
+                    <a href="/services/ss-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                      stainless steel railings
+                    </a>
+                    .
+                  </p>
+                )}
                 {service.slug === 'staircase-fabrication' && (
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
                     Planning a duplex or terrace staircase in a tight space? Compare spiral, floating and straight-flight layouts in our{' '}

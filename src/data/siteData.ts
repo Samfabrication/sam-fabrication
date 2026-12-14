@@ -534,7 +534,7 @@ export const servicesData: ServiceItem[] = [
     slug: 'event-fabrication',
     title: 'Event Fabrication',
     shortDescription: "Event fabrication vendors in Bangalore: custom stage trusses, exhibition stalls, corporate backdrop frames, entry arches & modular steel rigs.",
-    fullDescription: "Looking for dependable, fast-turnaround event fabrication vendors in Bangalore? SAM Fabrication Engineering Work partners with event management companies, exhibition designers, experiential marketing agencies, and corporate venues across Manyata Tech Park, Whitefield KTPO, Palace Grounds, and BIEC. We deliver robust modular stage trusses, custom steel entry arches, LED screen rigging frames, trade show booths, and heavy-duty temporary canopies with precision welding and strict on-time venue delivery.",
+    fullDescription: "Looking for a dependable event fabrication company or fast-turnaround event fabrication vendors in Bangalore? SAM Fabrication Engineering Work partners with event management companies, exhibition designers, experiential marketing agencies, and corporate venues across Manyata Tech Park, Whitefield KTPO, Palace Grounds, and BIEC. We deliver robust modular stage trusses, custom steel entry arches, LED screen rigging frames, trade show booths, and heavy-duty temporary canopies with precision welding and strict on-time venue delivery.",
     category: 'custom',
     image: '/images/project-terrace-pergola.webp',
     imageAlt: 'Custom event steel truss, corporate backdrop framework and canopy fabrication in Bangalore',
@@ -1084,12 +1084,30 @@ CNC laser technology allows fabricators to create custom privacy screens with bo
 ### 4. Window Box Grills with Planter Shelves
 Extended 6 to 9 inches outside the window frame, box grills provide a secure platform for potted balcony plants and succulents, creating vibrant green window gardens.
 
-### 5. Apartment Society Safety Compliance
-Most Bangalore apartment associations mandate uniform external facade appearances. We engineer safety grills that install inside the window reveal without altering external building profiles.`,
+### 5. Vertical Bar Grills
+The classic vertical bar grill uses evenly spaced square or round MS bars welded into a frame. It is simple, budget-friendly and easy to repaint, and keeping the bar gap narrow makes it a safe choice for children's rooms.
+
+### 6. Diamond & Criss-Cross Pattern Grills
+Flat bars run diagonally and are welded at every crossing to form a diamond lattice. The many welded joints make the grill rigid, and the pattern suits both traditional and transitional home elevations.
+
+### 7. Openable Grills with an Inside Lock
+Instead of a fixed grill, one panel is hinged and locks from the inside. It can be opened to clean the window glass or as an emergency exit, which makes it worth considering for bedroom windows.
+
+### 8. Grills with Mesh Backing
+A fine wire mesh fixed behind the grill helps keep pigeons and insects out while still letting air through. It is useful for kitchen, utility and bedroom windows where the window is often left open.
+
+### 9. Floral & Scroll Grills
+Curved flat-bar scrolls, leaf shapes and floral motifs give a decorative, traditional look. They suit older-style homes and can be finished in black, white or a contrasting accent colour.
+
+### 10. Inside-Reveal Grills for Apartment Facades
+Most Bangalore apartment associations mandate uniform external facade appearances. We engineer safety grills that install inside the window reveal without altering external building profiles.
+
+### Choosing the Right Design
+Start with what the window needs: security, ventilation, a planter ledge, an escape route or a quiet facade. Then pick the bar size, pattern and finish to match the rest of your home's metalwork, such as balcony grills, railings and the main gate. Every window grill we make is measured on site and made to fit.`,
     category: 'Grills',
     categorySlug: 'grills',
     date: 'Apr 28, 2024',
-    readTime: '4 min read',
+    readTime: '5 min read',
     image: '/images/blog-post-1.webp',
     imageAlt: 'Top 10 modern grill designs for windows combining security and aesthetics',
     author: {

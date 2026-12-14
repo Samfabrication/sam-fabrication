@@ -173,6 +173,29 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onOpenQuote })
               })}
             </div>
 
+            {post.slug === 'top-10-modern-grill-designs-for-windows' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Found a design you like? See our{' '}
+                <a href="/services/window-grills/" className="text-[#B77C26] hover:underline font-semibold">
+                  window grill work in Bangalore
+                </a>
+                , including balcony and safety door grills, made to measure.
+              </p>
+            )}
+            {post.slug === 'stainless-steel-vs-ms-railings' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Ready to choose? See our{' '}
+                <a href="/services/ms-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                  MS railings
+                </a>
+                {' '}and{' '}
+                <a href="/services/ss-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                  SS railings
+                </a>
+                {' '}for balconies, staircases and terraces in Bangalore.
+              </p>
+            )}
+
             {/* IN-ARTICLE CTA BOX */}
             <div className="mt-8 p-6 rounded-xl bg-[#0B0F15] text-white border border-[#222E3E] space-y-3">
               <span className="text-[10px] font-bold tracking-wider text-[#D49B37] uppercase">
