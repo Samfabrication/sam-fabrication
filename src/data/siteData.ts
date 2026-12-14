@@ -2291,6 +2291,11 @@ export const relatedServiceClusters: Record<string, RelatedServiceClusterItem[]>
   ],
   'window-grills': [
     {
+      slug: 'safety-doors',
+      tag: 'Main Door Security',
+      relationship: 'Pair window and balcony grills with a full MS, SS or laser-cut safety door, or a safety door grill, for the main entrance.'
+    },
+    {
       slug: 'ms-railings',
       tag: 'Balcony & Parapet Match',
       relationship: 'Match window grill patterns with matching mild steel safety railings on balconies, terraces, and parapets.'

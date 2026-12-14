@@ -167,6 +167,37 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                   </a>
                   , every installation is engineered at our Dasarahalli workshop for verified durability and structural safety.
                 </p>
+                {service.slug === 'window-grills' && (
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
+                    Enclosing a balcony? We make balcony grills here and matching{' '}
+                    <a href="/services/ms-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                      MS balcony railings
+                    </a>
+                    {' '}for the parapet. For the main entrance, compare an open safety door grill with a full{' '}
+                    <a href="/services/safety-doors/" className="text-[#B77C26] hover:underline font-semibold">
+                      MS, SS or laser-cut safety door
+                    </a>
+                    .
+                  </p>
+                )}
+                {service.slug === 'safety-doors' && (
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
+                    Securing the whole home? We also make{' '}
+                    <a href="/services/window-grills/" className="text-[#B77C26] hover:underline font-semibold">
+                      window grills and balcony grills
+                    </a>
+                    {' '}that can match your safety door's design and finish.
+                  </p>
+                )}
+                {service.slug === 'ms-railings' && (
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
+                    Want to fully enclose an open balcony or utility area instead of fitting a railing? See our{' '}
+                    <a href="/services/window-grills/" className="text-[#B77C26] hover:underline font-semibold">
+                      balcony grills
+                    </a>
+                    , made to match your railing pattern.
+                  </p>
+                )}
                 {service.slug === 'staircase-fabrication' && (
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mt-3">
                     Planning a duplex or terrace staircase in a tight space? Compare spiral, floating and straight-flight layouts in our{' '}
