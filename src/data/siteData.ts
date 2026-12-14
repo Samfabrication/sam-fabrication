@@ -1131,6 +1131,8 @@ Most Bangalore apartment associations mandate uniform external facade appearance
     slug: 'car-parking-shed-design-ideas',
     title: 'Car Parking Shed Design Ideas for Homes & Offices',
     excerpt: 'Discover stylish and durable car parking shed designs for residential and commercial spaces.',
+    seoTitle: 'Car Parking Shed Design for Home | Cantilever & Polycarbonate',
+    seoDescription: 'Car parking shed ideas for homes and offices: one-side cantilever sheds that keep the bay open, plus polycarbonate, tensile and metal sheet roofs compared.',
     content: `A well-designed car parking shed protects your vehicle investments from UV paint oxidation, falling tree debris, bird droppings, and intense seasonal downpours.
 
 ### Cantilever Carports: Maximum Parking Freedom
