@@ -21,10 +21,120 @@ interface BlogPostPageProps {
   onOpenQuote: () => void;
 }
 
+/** Related-article cards shown at the end of each post (slugs of other posts, in order). */
+const RELATED_POST_SLUGS: Record<string, string[]> = {
+  'how-to-choose-the-right-gate-for-your-home': [
+    'latest-main-gate-designs-for-modern-homes',
+    'how-to-maintain-gates-and-railings',
+    'car-parking-shed-design-ideas'
+  ],
+  'top-10-modern-grill-designs-for-windows': [
+    'stainless-steel-vs-ms-railings',
+    'latest-main-gate-designs-for-modern-homes',
+    'how-to-maintain-gates-and-railings'
+  ],
+  'stainless-steel-vs-ms-railings': [
+    'space-saving-staircase-design-ideas',
+    'how-to-maintain-gates-and-railings',
+    'top-10-modern-grill-designs-for-windows'
+  ],
+  'car-parking-shed-design-ideas': [
+    'how-to-choose-the-right-gate-for-your-home',
+    'latest-main-gate-designs-for-modern-homes',
+    'ms-structural-fabrication-commercial-projects'
+  ],
+  'latest-main-gate-designs-for-modern-homes': [
+    'how-to-choose-the-right-gate-for-your-home',
+    'top-10-modern-grill-designs-for-windows',
+    'how-to-maintain-gates-and-railings'
+  ],
+  'space-saving-staircase-design-ideas': [
+    'stainless-steel-vs-ms-railings',
+    'ms-structural-fabrication-commercial-projects',
+    'how-to-maintain-gates-and-railings'
+  ],
+  'ms-structural-fabrication-commercial-projects': [
+    'car-parking-shed-design-ideas',
+    'space-saving-staircase-design-ideas',
+    'stainless-steel-vs-ms-railings'
+  ],
+  'how-to-maintain-gates-and-railings': [
+    'stainless-steel-vs-ms-railings',
+    'how-to-choose-the-right-gate-for-your-home',
+    'latest-main-gate-designs-for-modern-homes'
+  ]
+};
+
+/** One in-article "related reading" sentence per post, linking to the most relevant other posts. */
+const RELATED_READING: Record<string, { lead: string; links: { slug: string; label: string }[] }> = {
+  'how-to-choose-the-right-gate-for-your-home': {
+    lead: 'Decided between sliding and swing? Browse',
+    links: [
+      { slug: 'latest-main-gate-designs-for-modern-homes', label: 'latest main gate designs for modern homes' },
+      { slug: 'how-to-maintain-gates-and-railings', label: 'how to maintain your gates and railings' }
+    ]
+  },
+  'top-10-modern-grill-designs-for-windows': {
+    lead: 'Matching your grills to the rest of your metalwork? Read',
+    links: [
+      { slug: 'stainless-steel-vs-ms-railings', label: 'stainless steel vs MS railings' },
+      { slug: 'latest-main-gate-designs-for-modern-homes', label: 'latest main gate designs' }
+    ]
+  },
+  'stainless-steel-vs-ms-railings': {
+    lead: 'Planning railings for a staircase or keeping them in shape? Read',
+    links: [
+      { slug: 'space-saving-staircase-design-ideas', label: 'space-saving staircase design ideas' },
+      { slug: 'how-to-maintain-gates-and-railings', label: 'how to maintain your gates and railings' }
+    ]
+  },
+  'car-parking-shed-design-ideas': {
+    lead: 'Making sure the shed and gate work together? Read',
+    links: [
+      { slug: 'how-to-choose-the-right-gate-for-your-home', label: 'how to choose the right gate for your home' },
+      { slug: 'latest-main-gate-designs-for-modern-homes', label: 'latest main gate designs' }
+    ]
+  },
+  'latest-main-gate-designs-for-modern-homes': {
+    lead: 'Still choosing how the gate should open? Read',
+    links: [
+      { slug: 'how-to-choose-the-right-gate-for-your-home', label: 'how to choose the right gate for your home' },
+      { slug: 'top-10-modern-grill-designs-for-windows', label: 'modern window grill designs' }
+    ]
+  },
+  'space-saving-staircase-design-ideas': {
+    lead: 'Choosing the railing for your staircase? Read',
+    links: [
+      { slug: 'stainless-steel-vs-ms-railings', label: 'stainless steel vs MS railings' },
+      { slug: 'how-to-maintain-gates-and-railings', label: 'how to maintain your gates and railings' }
+    ]
+  },
+  'ms-structural-fabrication-commercial-projects': {
+    lead: 'Looking at smaller steel structures? Read',
+    links: [
+      { slug: 'car-parking-shed-design-ideas', label: 'car parking shed design ideas' },
+      { slug: 'space-saving-staircase-design-ideas', label: 'space-saving staircase design ideas' }
+    ]
+  },
+  'how-to-maintain-gates-and-railings': {
+    lead: 'Replacing an old gate or railing instead? Read',
+    links: [
+      { slug: 'how-to-choose-the-right-gate-for-your-home', label: 'how to choose the right gate for your home' },
+      { slug: 'stainless-steel-vs-ms-railings', label: 'stainless steel vs MS railings' }
+    ]
+  }
+};
+
 export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onOpenQuote }) => {
-  const relatedPosts = blogPostsData
-    .filter((p) => p.id !== post.id)
-    .slice(0, 3);
+  // Hand-picked related articles per post, so readers move between genuinely related topics.
+  const curatedRelated = (RELATED_POST_SLUGS[post.slug] ?? [])
+    .map((slug) => blogPostsData.find((p) => p.slug === slug))
+    .filter((p): p is BlogPostItem => Boolean(p));
+  const relatedPosts = [
+    ...curatedRelated,
+    ...blogPostsData.filter((p) => p.id !== post.id && !curatedRelated.includes(p))
+  ].slice(0, 3);
+  const relatedReading = RELATED_READING[post.slug];
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -254,6 +364,21 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onOpenQuote })
                 <a href="/services/structural-steel-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
                   structural steel fabrication in Bangalore
                 </a>
+                .
+              </p>
+            )}
+
+            {relatedReading && (
+              <p className="mt-4 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                {relatedReading.lead}{' '}
+                {relatedReading.links.map((l, i) => (
+                  <React.Fragment key={l.slug}>
+                    {i > 0 && (i === relatedReading.links.length - 1 ? ' and ' : ', ')}
+                    <a href={`/blog/${l.slug}/`} className="text-[#B77C26] hover:underline font-semibold">
+                      {l.label}
+                    </a>
+                  </React.Fragment>
+                ))}
                 .
               </p>
             )}
