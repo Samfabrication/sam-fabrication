@@ -1054,7 +1054,7 @@ If you plan to install motorized remote control or smart RFID access in the futu
     category: 'Gates',
     categorySlug: 'gates',
     date: 'May 10, 2024',
-    readTime: '5 min read',
+    readTime: '2 min read',
     image: '/images/blog-featured-gate.webp',
     imageAlt: 'Architectural modern main gate with decorative gold laser-cut panel on luxury home',
     isFeatured: true,
@@ -1107,7 +1107,7 @@ Start with what the window needs: security, ventilation, a planter ledge, an esc
     category: 'Grills',
     categorySlug: 'grills',
     date: 'Apr 28, 2024',
-    readTime: '5 min read',
+    readTime: '3 min read',
     image: '/images/blog-post-1.webp',
     imageAlt: 'Top 10 modern grill designs for windows combining security and aesthetics',
     author: {
@@ -1136,7 +1136,7 @@ Start with what the window needs: security, ventilation, a planter ledge, an esc
     category: 'Railings',
     categorySlug: 'railings',
     date: 'Apr 20, 2024',
-    readTime: '6 min read',
+    readTime: '2 min read',
     image: '/images/blog-post-2.webp',
     imageAlt: 'Stainless steel vs mild steel railings side-by-side comparison',
     author: {
@@ -1159,11 +1159,30 @@ Traditional carports require four support pillars, which frequently obstruct car
 ### Roofing Material Breakdown:
 1. **Multiwall Polycarbonate Sheets:** Lightweight, highly impact resistant, blocks 99% UV rays, and allows pleasant diffused natural daylight.
 2. **Tensile PVC Membrane:** Architectural curved fabric roofs popular for commercial office parks and modern villas.
-3. **Color-Coated Metal Sheets:** Maximum thermal shade and lowest cost per square foot.`,
+3. **Color-Coated Metal Sheets:** Maximum thermal shade and lowest cost per square foot.
+
+### Car Parking Shed Designs for Home
+For an independent house or villa, the shed usually sits over the driveway or the front setback. Three layouts cover most homes:
+- **Wall-mounted lean-to shed:** The roof is fixed to the house wall on one side and supported on posts at the front. It is the simplest option when the parking space runs along a wall.
+- **One-side cantilever shed:** Columns stand on one side only, so the car can be parked and doors opened without a post in the way. It suits tight front yards.
+- **Free-standing two-post or four-post shed:** Used when there is no wall to fix to, or for two cars side by side.
+
+### Single Car vs Double Car Parking Sheds
+A double-car shed needs a wider span, so the roof frame and columns are heavier than a single-car shed. If space is tight, a cantilever design for two cars keeps the whole front open for parking. Measure the space with the car doors fully open before deciding the column positions.
+
+### Things to Plan Before Fabrication
+- **Height:** Leave enough clear height for the tallest vehicle you may park, including roof carriers.
+- **Roof slope and drainage:** Give the roof a slope so rain runs off, and plan where the water drains so it does not fall on the gate or the entrance.
+- **Fixing:** Check whether columns will be fixed to a concrete floor, a compound wall or new footings.
+- **Gate clearance:** Make sure the shed does not clash with a sliding or swing gate.
+- **Society or building rules:** Apartments and gated layouts may limit shed height, colour or roofing material.
+
+### Getting a Quote
+Share photos of the parking area, rough measurements, the number of cars and your preferred roofing material. A site visit then confirms the column positions and slope before fabrication.`,
     category: 'Car Parking Sheds',
     categorySlug: 'car-parking-sheds',
     date: 'Apr 15, 2024',
-    readTime: '5 min read',
+    readTime: '3 min read',
     image: '/images/blog-post-3.webp',
     imageAlt: 'Car parking shed design ideas for residential villas and corporate campuses',
     author: {
@@ -1187,11 +1206,26 @@ Pairing dark architectural charcoal steel frames with geometric gold or brass CN
 Louvered metal slats angled at 45 degrees permit cross-ventilation while providing complete visual privacy from street passersby.
 
 ### 3. Integrated Wicket Gates
-For residential compounds with frequent pedestrian traffic, fabricating a discrete walk-in wicket gate inside the main driveway sliding gate eliminates the hassle of opening the entire heavy gate for a person.`,
+For residential compounds with frequent pedestrian traffic, fabricating a discrete walk-in wicket gate inside the main driveway sliding gate eliminates the hassle of opening the entire heavy gate for a person.
+
+### 4. Sliding Main Gate Designs
+Sliding gates suit driveways where there is no space for the gate to swing inward. Popular sliding gate designs include full sheet panels with a laser-cut border, horizontal pipe or flat-bar gates, and mixed designs with a solid lower half and an open upper half for light and air.
+
+### 5. Swing Gate Designs
+Two-leaf swing gates suit wide, level driveways. A symmetrical laser-cut pattern on both leaves, or a plain frame with vertical bars and a decorative top, gives a classic look.
+
+### 6. Compound Gate Designs
+Compound gates for independent houses and plots usually combine a driveway gate with a separate pedestrian gate in the same design. Matching the compound wall grill or railing to the gate pattern makes the whole frontage look planned.
+
+### 7. Simple MS Gate Designs on a Budget
+A plain MS frame with vertical square bars, finished in primer and enamel paint, is the most economical main gate. Adding a small laser-cut panel or a name plate gives it character without much extra cost.
+
+### Choosing a Gate Design
+Start with how the gate will open (sliding or swing), how much privacy you want (solid, louvered or open), and whether you need a wicket gate for daily use. Then choose the pattern and finish to match your window grills and railings. Every gate is measured on site before fabrication.`,
     category: 'Design Ideas',
     categorySlug: 'design-ideas',
     date: 'Apr 05, 2024',
-    readTime: '7 min read',
+    readTime: '2 min read',
     image: '/images/blog-post-4.webp',
     imageAlt: 'Latest modern main gate designs with CNC laser cutting and gold accents',
     author: {
@@ -1210,11 +1244,23 @@ For residential compounds with frequent pedestrian traffic, fabricating a discre
 A single central heavy-duty steel I-beam spine supports cantilevered step brackets. With open risers, natural daylight flows freely across levels, making compact rooms feel spacious.
 
 ### 2. Compact Metal Spiral Stairs
-With a minimum diameter requirement of just 4.5 feet, custom spiral staircases provide access to rooftop gardens, mezzanine libraries, or duplex attics without sacrificing ground-floor living area.`,
+With a minimum diameter requirement of just 4.5 feet, custom spiral staircases provide access to rooftop gardens, mezzanine libraries, or duplex attics without sacrificing ground-floor living area.
+
+### 3. Straight-Flight Steel Stairs Along a Wall
+A single straight flight fixed along a side wall takes the least floor depth for a given height. It works well for duplex flats and terrace access where the stair can run along a boundary.
+
+### 4. L-Shaped and U-Shaped Stairs with a Landing
+When there is not enough length for a straight flight, turning the stair at a landing fits it into a corner. The landing also gives a resting point on taller floor-to-floor heights.
+
+### 5. External Metal Stairs to the Terrace
+An outside MS staircase to the terrace or first floor saves indoor space completely. It needs a weather-resistant finish and a sturdy railing.
+
+### Choosing a Space-Saving Staircase
+Measure the floor-to-floor height, the opening in the slab and the floor space available. Spiral stairs need the least floor area but carry less furniture; straight and L-shaped stairs are easier for daily use. Tread material, such as chequered plate, wood or granite, and the railing design can then be chosen to match the room.`,
     category: 'Staircases',
     categorySlug: 'staircases',
     date: 'Apr 28, 2024',
-    readTime: '5 min read',
+    readTime: '2 min read',
     image: '/images/blog-post-5.webp',
     imageAlt: 'Space saving staircase design ideas for compact duplex houses',
     author: {
@@ -1234,7 +1280,7 @@ Large-span commercial fabrication requires strict adherence to IS 800 standards 
     category: 'MS Structures',
     categorySlug: 'ms-structures',
     date: 'Mar 20, 2024',
-    readTime: '6 min read',
+    readTime: '2 min read',
     image: '/images/blog-post-6.webp',
     imageAlt: 'MS structural fabrication for commercial warehouses and PEB structures',
     author: {
@@ -1256,11 +1302,20 @@ Wipe dirt and gravel from sliding gate ground tracks. Apply high-viscosity lithi
 Avoid chlorine-based bleach or acidic tile cleaners near SS railings. Clean surfaces with mild detergent and microfibre cloth along the grain to maintain showroom shine.
 
 ### 3. Mild Steel Rust Spot Inspection
-Inspect weld seams annually. If surface scratches occur, immediately touch up with zinc phosphate anti-rust primer and matching topcoat to seal the steel.`,
+Inspect weld seams annually. If surface scratches occur, immediately touch up with zinc phosphate anti-rust primer and matching topcoat to seal the steel.
+
+### 4. Check Hinges, Locks and Stoppers
+A swing gate that drags on the ground or a sliding gate that jumps off its track usually has a worn hinge, roller or stopper. Fixing it early stops the frame from bending.
+
+### 5. Repaint Before Rust Spreads
+MS gates, grills and railings exposed to rain need repainting every few years. Clean off loose paint and rust, apply primer, then the topcoat.
+
+### When to Call for Repair
+Call a fabricator if a weld joint has cracked, a gate has sagged, a railing post is loose, or rust has eaten through a bar. These need welding or part replacement rather than paint.`,
     category: 'Maintenance Tips',
     categorySlug: 'maintenance-tips',
     date: 'Apr 08, 2024',
-    readTime: '4 min read',
+    readTime: '2 min read',
     image: '/images/feedback-balcony.webp',
     imageAlt: 'Maintenance tips for steel gates, window grills and balcony railings',
     author: {

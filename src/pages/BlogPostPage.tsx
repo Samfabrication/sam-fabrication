@@ -196,6 +196,68 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({ post, onOpenQuote })
               </p>
             )}
 
+            {post.slug === 'car-parking-shed-design-ideas' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Planning a shed for your home or office? See our{' '}
+                <a href="/services/car-parking-sheds/" className="text-[#B77C26] hover:underline font-semibold">
+                  car parking shed fabrication in Bangalore
+                </a>
+                , or our{' '}
+                <a href="/services/metal-sheds/" className="text-[#B77C26] hover:underline font-semibold">
+                  metal sheds and roofing
+                </a>
+                {' '}for terraces and larger spaces.
+              </p>
+            )}
+            {(post.slug === 'latest-main-gate-designs-for-modern-homes' || post.slug === 'how-to-choose-the-right-gate-for-your-home') && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Ready to build your gate? See our{' '}
+                <a href="/services/gate-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
+                  gate fabrication in Bangalore
+                </a>
+                {' '}for sliding, swing, compound and wicket gates, or our{' '}
+                <a href="/services/ms-gates/" className="text-[#B77C26] hover:underline font-semibold">
+                  MS gates
+                </a>
+                .
+              </p>
+            )}
+            {post.slug === 'space-saving-staircase-design-ideas' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Need a staircase made to fit your space? See our{' '}
+                <a href="/services/staircase-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
+                  staircase fabrication in Bangalore
+                </a>
+                , and matching{' '}
+                <a href="/services/ms-railings/" className="text-[#B77C26] hover:underline font-semibold">
+                  MS staircase railings
+                </a>
+                .
+              </p>
+            )}
+            {post.slug === 'how-to-maintain-gates-and-railings' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                Gate sagging or a weld cracked? See our{' '}
+                <a href="/services/gate-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
+                  gate repair and welding
+                </a>
+                {' '}and{' '}
+                <a href="/services/custom-welding-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
+                  welding services in Bangalore
+                </a>
+                .
+              </p>
+            )}
+            {post.slug === 'ms-structural-fabrication-commercial-projects' && (
+              <p className="mt-6 text-xs sm:text-sm text-gray-700 leading-relaxed">
+                See our{' '}
+                <a href="/services/structural-steel-fabrication/" className="text-[#B77C26] hover:underline font-semibold">
+                  structural steel fabrication in Bangalore
+                </a>
+                .
+              </p>
+            )}
+
             {/* IN-ARTICLE CTA BOX */}
             <div className="mt-8 p-6 rounded-xl bg-[#0B0F15] text-white border border-[#222E3E] space-y-3">
               <span className="text-[10px] font-bold tracking-wider text-[#D49B37] uppercase">
