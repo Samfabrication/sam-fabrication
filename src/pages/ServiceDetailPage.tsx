@@ -55,7 +55,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
     service.slug === 'custom-welding-fabrication'
       ? 'Welding Shop in Bangalore | Doorstep & Same-Day Welding | SAM Fabrication'
       : service.slug === 'structural-steel-fabrication'
-        ? 'Heavy Structural Steel Fabrication Company in Bangalore | PEB & I-Beam Works | SAM Fabrication'
+        ? 'Heavy Structural Steel Fabrication in Bangalore | Beams, Mezzanines & Trusses'
         : service.slug === 'event-fabrication'
           ? 'Event Fabrication Vendors in Bangalore | Stage Truss, Booths & Arches | SAM Fabrication'
           : service.slug === 'staircase-fabrication'

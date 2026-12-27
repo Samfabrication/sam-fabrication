@@ -404,41 +404,44 @@ export const servicesData: ServiceItem[] = [
     id: 'structural-steel-fabrication',
     slug: 'structural-steel-fabrication',
     title: 'Heavy Structural Steel Fabrication',
-    shortDescription: "Heavy structural steel fabrication in Bangalore: PEB warehouse framing, industrial mezzanine floors, crane girders, I-beams & factory structures.",
-    fullDescription: "As one of the leading heavy fabrication companies in Bangalore, SAM Fabrication Engineering Work serves industrial corridors across Peenya, Bidadi, Bommasandra, Whitefield, Nelamangala, and Hoskote. If you need trusted steel fabrication works in Bangalore for warehouses, pre-engineered steel buildings (PEB), industrial mezzanine storage floors, crane gantries, or machinery skids, our workshop fabricates heavy I-beam columns and portal frames engineered strictly to IS 800 and IS 2062 standards with ultrasonic weld inspection.",
+    shortDescription: "Structural steel beams and columns, mezzanine floors, industrial sheds and roof trusses, made at our Dasarahalli workshop in Bangalore. Call +91 94533 44824.",
+    fullDescription: "SAM Fabrication Engineering Work takes on four kinds of structural steel work in Bangalore: steel beams and columns, mezzanine floors, industrial sheds and roof trusses. If you are looking for heavy fabrication or steel fabrication works in Bangalore for one of these jobs, we fabricate the steel at our workshop on Dasarahalli Main Road and install it on site. Each structure is sized to the span, the load and your drawings, which we confirm after site measurement. For roofing sheets and smaller terrace or storage sheds, see our Metal Sheds service.",
     category: 'structural',
     image: '/images/project-ms-structure.webp',
-    imageAlt: 'Heavy structural steel fabrication and industrial warehouse trusses in Bidadi Bangalore',
+    imageAlt: 'Structural steel framework with beams, columns and roof trusses',
     features: [
-      'Heavy steel structural fabrication adhering to IS 800 & AWS D1.1 welding standards',
-      'Complete pre-engineered building (PEB) detailing, truss assembly, and crane erection',
-      'Heavy-duty industrial mezzanine floors to double warehouse storage capacity',
-      'Machinery bases, heavy plate bending, gusseted columns & dye-penetrant weld testing'
+      'Steel beams and columns fabricated to your drawings or site measurements',
+      'Steel mezzanine floors that add usable floor space inside factories, warehouses and sheds',
+      'Industrial shed structures with steel columns, rafters and roof framing',
+      'MS roof trusses made at our Dasarahalli workshop and installed on site'
     ],
-    materials: ['IS 2062 Grade E250 / E350 Heavy Steel', 'Heavy I-Beams (ISMB / NPB)', 'MS Plates (8mm to 25mm)', 'Channel & Angle Trusses'],
+    materials: ['Mild Steel (MS) Beams & Columns', 'MS Channels & Angles', 'MS Plates for Base & Gusset Plates', 'MS Hollow Sections'],
     specs: [
-      { label: 'Welding Standards', value: 'SMAW, GMAW / MIG & Flux-Core heavy structural welding' },
-      { label: 'Load & Safety', value: 'Engineered for heavy industrial crane loads & Seismic Zone II' },
+      { label: 'Work We Take On', value: 'Beams & columns, mezzanine floors, industrial sheds, roof trusses' },
+      { label: 'Sizing', value: 'Set by span, load and your drawings, confirmed after site measurement' },
       { label: 'Indicative Rate Basis', value: 'Quoted per kg / per metric ton based on tonnage & complexity' }
     ],
     faqs: [
       {
-        question: 'Do you handle heavy structural fabrication for warehouses and factories in Bangalore?',
-        answer: 'Yes. We undertake heavy steel structural fabrication, PEB sheds, crane girders, and industrial mezzanine floors across Peenya, Bidadi, Nelamangala, Bommasandra, and Hoskote.'
+        question: 'What structural steel work do you take on in Bangalore?',
+        answer: 'We take on four kinds of structural steel work: steel beams and columns, mezzanine floors, industrial sheds and roof trusses. Call or WhatsApp +91 94533 44824 with your drawings or site details.'
       },
       {
-        question: 'How are heavy structural steel fabrication rates calculated in Bangalore?',
-        answer: 'Heavy fabrication pricing is typically quoted per kg or per metric ton depending on section sizes (ISMB/ISA/plate thickness), erection height, and epoxy primer specifications.'
+        question: 'How are structural steel fabrication rates calculated in Bangalore?',
+        answer: 'Structural work is quoted per kg or per metric ton, based on the steel sections used, the total amount of steel and the height of installation. We give a quote after checking your drawings or measuring the site.'
       },
       {
-        question: "What is the structural steel fabrication works in Bangalore price list per kg and per ton?",
-        answer: "Structural steel fabrication works in Bangalore range between ₹95 and ₹135 per kg for full material supply, shop cutting, MIG structural welding, anti-corrosive epoxy primer, and crane erection. For client-supplied steel (labour and job work only), rates range from ₹28 to ₹42 per kg depending on plate thickness, joint complexity, and height of erection."
+        question: 'Do you build steel mezzanine floors?',
+        answer: 'Yes. We fabricate steel mezzanine floors on beams and columns to add floor space inside factories, warehouses and sheds. The steel sizes depend on the span and the load the floor must carry, which we confirm after site measurement.'
       },
       {
-        question: "What is the address and contact number for heavy steel fabricators near me in Bangalore?",
-        answer: "SAM Fabrication Engineering Work operates from Dasarahalli Main Road, near Sobha Moonstone, Bengaluru, Karnataka 560024. Reach our industrial fabrication desk at +91 94533 44824 (call or WhatsApp) or email info@samfabrication.in for tender drawings, structural calculations, and BOQ reviews."
+        question: 'Do you make industrial sheds and roof trusses?',
+        answer: 'Yes. We fabricate industrial shed structures with steel columns and roof trusses, and make MS roof trusses at our Dasarahalli workshop for installation on site. For roofing sheets and smaller terrace or storage sheds, see our Metal Sheds service.'
+      },
+      {
+        question: "What is the address and contact number for structural steel fabricators near me in Bangalore?",
+        answer: "SAM Fabrication Engineering Work is on Dasarahalli Main Road, near Sobha Moonstone, Bengaluru, Karnataka 560024. Call or WhatsApp +91 94533 44824 or email info@samfabrication.in to discuss your beams, columns, mezzanine floor, industrial shed or roof truss work."
       }
-    
     ]
   },
   {
