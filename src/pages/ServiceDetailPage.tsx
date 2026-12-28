@@ -17,6 +17,7 @@ import { projectsData, siteConfig, weldingCapabilitiesData, servicesData, relate
 import { CtaBanner } from '../components/CtaBanner';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SeoHead } from '../components/SeoHead';
+import { WorkPhotoGallery } from '../components/WorkPhotoGallery';
 
 interface ServiceDetailPageProps {
   service: ServiceItem;
@@ -331,6 +332,14 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ service, o
                     </tbody>
                   </table>
                 </div>
+              </div>
+
+              {/* Real site photos supplied by SAM Fabrication */}
+              <div className="pt-4 border-t border-gray-200">
+                <WorkPhotoGallery
+                  serviceSlug={service.slug}
+                  heading="Real Photos From Our Recent Jobs"
+                />
               </div>
 
               {/* Related Projects Showcase */}

@@ -17,6 +17,7 @@ import { StatCounters } from '../components/StatCounters';
 import { CtaBanner } from '../components/CtaBanner';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SeoHead } from '../components/SeoHead';
+import { WorkPhotoGallery } from '../components/WorkPhotoGallery';
 import { ProjectItem } from '../types';
 
 interface OurWorkPageProps {
@@ -126,6 +127,17 @@ export const OurWorkPage: React.FC<OurWorkPageProps> = ({ onOpenQuote }) => {
             </span>
           </div>
 
+        </div>
+      </section>
+
+      {/* REAL SITE PHOTOS (supplied by SAM Fabrication) */}
+      <section className="bg-white text-gray-900 pt-14 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <WorkPhotoGallery
+            heading="Real Photos From Our Recent Jobs"
+            intro="Photos taken on site by our team: railings, grills, roofing sheds, a staircase partition and a kitchen partition we fabricated and installed."
+            showServiceLinks
+          />
         </div>
       </section>
 
